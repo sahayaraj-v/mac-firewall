@@ -1,0 +1,57 @@
+name: Build macOS DMG
+
+on:
+  push:
+    branches:
+      - main
+      - "build/**"
+      - "feat/**"
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      configuration:
+        description: "Xcode build configuration"
+        required: false
+        default: "LocalDev"
+        type: choice
+        options:
+          - LocalDev
+          - Release
+
+jobs:
+  build-dmg:
+    name: Build, Test & Package MacFirewall.dmg
+    runs-on: macos-15
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: |
+          xcodebuild -version
+          swift --version
+
+      - name: Build, Test & Generate DMG
+        env:
+          BUILD_CONFIG: ${{ github.event.inputs.configuration || 'LocalDev' }}
+        run: |
+          chmod +x scripts/build_dmg.sh
+          ./scripts/build_dmg.sh \
+            --configuration "$BUILD_CONFIG" \
+            --test \
+            --output dist/MacFirewall.dmg
+
+      - name: Inspect built artifacts
+        run: |
+          ls -lh dist/
+          cat dist/MacFirewall.dmg.sha256
+
+      - name: Upload MacFirewall.dmg artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: MacFirewall-macOS-DMG
+          path: |
+            dist/MacFirewall.dmg
+            dist/MacFirewall.dmg.sha256
+          retention-days: 30

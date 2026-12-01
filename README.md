@@ -97,6 +97,26 @@ In Xcode, select either scheme (`MacFirewall (Local Dev)` or `MacFirewall`) and 
 
 ---
 
+## Building a `.dmg` Installer
+
+### Local macOS Build
+Run the build script on any Mac with Xcode installed:
+
+```bash
+# Ad-hoc Universal Binary (arm64 + x86_64) without an Apple Developer account:
+./scripts/build_dmg.sh --test
+
+# Signed Release build (after setting DEVELOPMENT_TEAM in Config/Signing.xcconfig):
+./scripts/build_dmg.sh --configuration Release --test
+```
+
+This generates `dist/MacFirewall.dmg` (with a drag-to-`Applications` layout) and `dist/MacFirewall.dmg.sha256`.
+
+### GitHub Actions (`macos-15`)
+The workflow in `.github/workflows/build-dmg.yml` automatically builds, runs `MacFirewallTests`, and uploads `MacFirewall.dmg` as a downloadable workflow artifact on pushes, PRs, or manual dispatch.
+
+---
+
 ## Regenerating the Xcode Project
 
 `MacFirewall.xcodeproj` is already checked in and ready to open. If you add or remove source files, regenerate it with either:

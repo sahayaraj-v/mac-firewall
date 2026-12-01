@@ -5,6 +5,7 @@
 *.xccheckout
 DerivedData/
 build/
+dist/
 .build/
 .swiftpm/
 *.moved-aside
