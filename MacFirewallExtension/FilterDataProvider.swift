@@ -67,7 +67,7 @@ final class FilterDataProvider: NEFilterDataProvider {
     override func handleNewFlow(_ flow: NEFilterFlow) -> NEFilterNewFlowVerdict {
         let resolvedApp = AuditTokenResolver.resolve(
             auditTokenData: flow.sourceAppAuditToken,
-            fallbackSourceIdentifier: flow.sourceAppIdentifier
+            fallbackSourceIdentifier: nil
         )
 
         let flowDirection: RuleDirection = (flow.direction == .inbound) ? .inbound : .outbound
@@ -127,7 +127,7 @@ final class FilterDataProvider: NEFilterDataProvider {
 
         let resolvedApp = AuditTokenResolver.resolve(
             auditTokenData: flow.sourceAppAuditToken,
-            fallbackSourceIdentifier: flow.sourceAppIdentifier
+            fallbackSourceIdentifier: nil
         )
 
         let metric = FlowMetricReport(
