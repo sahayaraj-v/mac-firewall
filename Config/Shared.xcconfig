@@ -1,0 +1,15 @@
+// Shared build settings for MacFirewall and MacFirewallExtension
+// Override APP_BUNDLE_ID or DEVELOPMENT_TEAM in Signing.xcconfig (or gitignored Local.xcconfig)
+
+APP_BUNDLE_ID = com.macfirewall.app
+EXTENSION_BUNDLE_ID = $(APP_BUNDLE_ID).extension
+
+MARKETING_VERSION = 1.0.0
+CURRENT_PROJECT_VERSION = 1
+
+MACOSX_DEPLOYMENT_TARGET = 14.0
+SWIFT_VERSION = 5.0
+ENABLE_HARDENED_RUNTIME = YES
+
+#include? "Signing.xcconfig"
+#include? "Local.xcconfig"

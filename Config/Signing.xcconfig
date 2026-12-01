@@ -1,0 +1,10 @@
+// Set your Apple Developer Team ID here to enable the kernel-level NetworkExtension System Extension.
+// Example:
+//   DEVELOPMENT_TEAM = ABCDE12345
+//   APP_BUNDLE_ID = com.yourname.macfirewall
+//
+// If you don't have a paid Apple Developer account, select the "MacFirewall (Local Dev)" scheme
+// in Xcode to build and run immediately with live network monitoring and history tracking.
+
+DEVELOPMENT_TEAM =
+CODE_SIGN_STYLE = Automatic

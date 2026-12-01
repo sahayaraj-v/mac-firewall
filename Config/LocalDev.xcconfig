@@ -1,0 +1,10 @@
+// LocalDev build configuration: ad-hoc signing without restricted System Extension entitlements.
+// Allows building and running the app on any Mac without a paid Apple Developer account.
+
+#include "Shared.xcconfig"
+
+DEVELOPMENT_TEAM =
+CODE_SIGN_STYLE = Manual
+CODE_SIGN_IDENTITY = -
+ENABLE_HARDENED_RUNTIME = NO
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG LOCAL_DEV

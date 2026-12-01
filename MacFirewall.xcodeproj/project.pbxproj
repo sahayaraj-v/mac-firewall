@@ -1,0 +1,882 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F9F0D435730F47E1BC098A02 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7ADC18C8BF0F8FEE2DB93613; };
+		CA217C52C81FBC452FDB8592 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF4421BF7A78DFEAF0A03F7B; };
+		B09998E2B81237BB09685612 /* MacFirewallApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E2BA018271699E84BC7ECF; };
+		AF14F941FC413667664C99D7 /* FirewallIPCClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 309816553DB6C2161FCC3E51; };
+		7DF01BD71DC02D6197E9A04F /* LaunchAtLoginManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = C24759AD6378194222FC99F0; };
+		9D81A63F1253335CD9EA59F8 /* NetworkMonitorService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06FCA2CC35AF9788DD629B28; };
+		94667D4622C8E467C5511EAF /* ProcessAppResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E9E1E06EDE97C28175CC545; };
+		0F15355D6976403A16C649D4 /* SystemExtensionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E9205E7C2E0D221B1673F34; };
+		A0D9D89C31A94CEC9BD50ED8 /* UsageDatabase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46920BE0AB05F7D9A15A72D9; };
+		F23E8A17F39D6A553AD50E59 /* AppDetailSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 492A58A2F8A447AD90C50A8D; };
+		A86A71B0756904C64B86FC0F /* ApplicationsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33A8861B26D2858394DDB166; };
+		113297D2AEC737809DF29A8C /* AppIconView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0D444A20EF727512B216311; };
+		A59236ECE333E73785F11B32 /* StatCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0242102A675B4AB3D650A1AC; };
+		F39B14D97865DD193F5B352C /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD37344F11F5F9A272CCBC33; };
+		9ED84D5A25BA17DFC7821147 /* ActivityLogView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FF6927D0EF845D48493B939; };
+		741186CF17D65383620437B6 /* FirewallRulesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE5087B37CE40004EA3F9B19; };
+		1B6D439B1283186197CB9976 /* UsageHistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84E7646608DA89D59B64E556; };
+		C72B5A975C26AB4BAD9B2E32 /* MainWindowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E90BD33C8546837BC4F4BBD6; };
+		74E2E5397EB91E3C8DBEC51F /* MenuBarPopoverView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C8425A891F03D7AE364C5A82; };
+		E2AAA3E580F5646F440B5237 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B940D8082F86628557A5A00; };
+		7046E7B7871867134FE0C5F9 /* FirewallXPCProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35217D412F507083777854F7; };
+		B4F203506A274A739F32B234 /* AppNetworkModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A0EB2B0823813CE9E25A97E; };
+		4A7CE4E2F5DEF7B2C00C8455 /* FirewallConfigurationPayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = D23F04BE77A696974737BA01; };
+		EACFF8911211A6392089E4FF /* FirewallRule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09648F758BAF43927E6147E2; };
+		56CCDE7C475B8EA22E5F7B6F /* FirewallRuleEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EE6D840991BA9BE5EF24E5B; };
+		0BE75E62E2ACAF8F004F78D8 /* ByteFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81E3AC8267CFA4E1E3B0F64B; };
+		87AF405C5C28E3B43F8AB9B0 /* NettopParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5AF7A02AA0E870329778C2B; };
+		B3314FD51ACDF01DD37A6572 /* AuditTokenResolver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EFD2E85F22A66D124779112; };
+		B1DE1A2627123183C39B3245 /* FilterDataProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03CB048460F9EF0E363EEC82; };
+		688BD2A7179066BA7561671E /* IPCServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93F4CE89845FAA0E123B898A; };
+		8E16B4B96EC39393E4CBA6DD /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2923872BF449F8BAAE17DB8; };
+		18F30437506F5C966FB55606 /* FirewallXPCProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 35217D412F507083777854F7; };
+		F2E2D8F58EFA0A5FE8FECD46 /* AppNetworkModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A0EB2B0823813CE9E25A97E; };
+		14643134CEE38F196B10DCB2 /* FirewallConfigurationPayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = D23F04BE77A696974737BA01; };
+		5361992F99989500AA624DD6 /* FirewallRule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 09648F758BAF43927E6147E2; };
+		E498F22CCFC6C03CC0D5494B /* FirewallRuleEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EE6D840991BA9BE5EF24E5B; };
+		F7A00DD680054C4A35D81EB3 /* ByteFormatter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81E3AC8267CFA4E1E3B0F64B; };
+		332B946E056ADA572B617694 /* NettopParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5AF7A02AA0E870329778C2B; };
+		1EB0B0869509288C9526F5FE /* ByteFormatterTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE47ED57289081402CAF3E06; };
+		B9728B413FCD5718E2B13BEE /* FirewallRuleEngineTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5919AFC5E0749CE91120360E; };
+		F945719D09290124FB58B791 /* NettopParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C0C25DAE8391B22443138EA; };
+		EB125B2021061FD064E7D9D3 /* UsageDatabaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 068A43611297506B5358A3A0; };
+		50FDD998376F3BF03BDE34BB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 402517879312764E355658EA; };
+		09F497C0800A6002AA92C7DE /* NetworkExtension.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A8302DD32220A6A648FFF11E; };
+		2115C0FE1085EC0F86997E03 /* SystemExtensions.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ED496A83CDBEFFE9DF05F454; };
+		097AEAD2A7A9039EF05EE85E /* ServiceManagement.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F2A054C33F7D8AAB77697340; };
+		4A69AEB64A55B7F47B28C6B1 /* libsqlite3.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = C5B3FA8D426296421D147207; };
+		1ABBE3943213E4247D25E3BC /* NetworkExtension.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A8302DD32220A6A648FFF11E; };
+		9421E63FB488D79D9074C50B /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3FAF22F0282EDC12166EDECC; };
+		C29B20F9FDE516A19306DBB2 /* MacFirewallExtension.systemextension in Embed System Extensions */ = {isa = PBXBuildFile; fileRef = C99272A893181F024CBC8E28; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2EC93577570D49C64B5B787F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 04DE65AF4E14DA9CDD159743 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 06F6E10C923F96800FD8EFF9;
+			remoteInfo = MacFirewallExtension;
+		};
+		564A55ABB46BFBC303D1931B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 04DE65AF4E14DA9CDD159743 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 44A89D09E2065D06728462FC;
+			remoteInfo = MacFirewall;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		D00834EC74A8169194C87D54 /* Embed System Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = Contents/Library/SystemExtensions;
+			dstSubfolderSpec = 1;
+			files = (
+				C29B20F9FDE516A19306DBB2 /* MacFirewallExtension.systemextension in Embed System Extensions */,
+			);
+			name = "Embed System Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		35217D412F507083777854F7 /* FirewallXPCProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirewallXPCProtocol.swift; sourceTree = "<group>"; };
+		6A0EB2B0823813CE9E25A97E /* AppNetworkModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppNetworkModels.swift; sourceTree = "<group>"; };
+		D23F04BE77A696974737BA01 /* FirewallConfigurationPayload.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirewallConfigurationPayload.swift; sourceTree = "<group>"; };
+		09648F758BAF43927E6147E2 /* FirewallRule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirewallRule.swift; sourceTree = "<group>"; };
+		6EE6D840991BA9BE5EF24E5B /* FirewallRuleEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirewallRuleEngine.swift; sourceTree = "<group>"; };
+		81E3AC8267CFA4E1E3B0F64B /* ByteFormatter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ByteFormatter.swift; sourceTree = "<group>"; };
+		A5AF7A02AA0E870329778C2B /* NettopParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NettopParser.swift; sourceTree = "<group>"; };
+		7ADC18C8BF0F8FEE2DB93613 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		CF4421BF7A78DFEAF0A03F7B /* AppState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		70E2BA018271699E84BC7ECF /* MacFirewallApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacFirewallApp.swift; sourceTree = "<group>"; };
+		309816553DB6C2161FCC3E51 /* FirewallIPCClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirewallIPCClient.swift; sourceTree = "<group>"; };
+		C24759AD6378194222FC99F0 /* LaunchAtLoginManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchAtLoginManager.swift; sourceTree = "<group>"; };
+		06FCA2CC35AF9788DD629B28 /* NetworkMonitorService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkMonitorService.swift; sourceTree = "<group>"; };
+		6E9E1E06EDE97C28175CC545 /* ProcessAppResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcessAppResolver.swift; sourceTree = "<group>"; };
+		6E9205E7C2E0D221B1673F34 /* SystemExtensionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemExtensionManager.swift; sourceTree = "<group>"; };
+		46920BE0AB05F7D9A15A72D9 /* UsageDatabase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageDatabase.swift; sourceTree = "<group>"; };
+		492A58A2F8A447AD90C50A8D /* AppDetailSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDetailSheet.swift; sourceTree = "<group>"; };
+		33A8861B26D2858394DDB166 /* ApplicationsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ApplicationsListView.swift; sourceTree = "<group>"; };
+		B0D444A20EF727512B216311 /* AppIconView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppIconView.swift; sourceTree = "<group>"; };
+		0242102A675B4AB3D650A1AC /* StatCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatCardView.swift; sourceTree = "<group>"; };
+		DD37344F11F5F9A272CCBC33 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		6FF6927D0EF845D48493B939 /* ActivityLogView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ActivityLogView.swift; sourceTree = "<group>"; };
+		EE5087B37CE40004EA3F9B19 /* FirewallRulesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirewallRulesView.swift; sourceTree = "<group>"; };
+		84E7646608DA89D59B64E556 /* UsageHistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageHistoryView.swift; sourceTree = "<group>"; };
+		E90BD33C8546837BC4F4BBD6 /* MainWindowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainWindowView.swift; sourceTree = "<group>"; };
+		C8425A891F03D7AE364C5A82 /* MenuBarPopoverView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarPopoverView.swift; sourceTree = "<group>"; };
+		7B940D8082F86628557A5A00 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		5EFD2E85F22A66D124779112 /* AuditTokenResolver.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuditTokenResolver.swift; sourceTree = "<group>"; };
+		03CB048460F9EF0E363EEC82 /* FilterDataProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilterDataProvider.swift; sourceTree = "<group>"; };
+		93F4CE89845FAA0E123B898A /* IPCServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IPCServer.swift; sourceTree = "<group>"; };
+		B2923872BF449F8BAAE17DB8 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		FE47ED57289081402CAF3E06 /* ByteFormatterTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ByteFormatterTests.swift; sourceTree = "<group>"; };
+		5919AFC5E0749CE91120360E /* FirewallRuleEngineTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirewallRuleEngineTests.swift; sourceTree = "<group>"; };
+		1C0C25DAE8391B22443138EA /* NettopParserTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NettopParserTests.swift; sourceTree = "<group>"; };
+		068A43611297506B5358A3A0 /* UsageDatabaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UsageDatabaseTests.swift; sourceTree = "<group>"; };
+		BA115F7268F602E14DF6B505 /* Shared.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Shared.xcconfig; sourceTree = "<group>"; };
+		7689A9BE1581C61DCBEAC4CA /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Signing.xcconfig; sourceTree = "<group>"; };
+		BE0E71168EB30B1D010B92ED /* LocalDev.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = LocalDev.xcconfig; sourceTree = "<group>"; };
+		FE9D1F526358A9E90F6FDF15 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F32C469CE050BDACEC271ACE /* MacFirewall.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MacFirewall.entitlements; sourceTree = "<group>"; };
+		028C51ECAA1B639CD8010552 /* MacFirewall-Local.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "MacFirewall-Local.entitlements"; sourceTree = "<group>"; };
+		DBC027DC3EDC7E0414E99AE5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		F4D30FA8A7B6E1B4FDD7BA24 /* MacFirewallExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MacFirewallExtension.entitlements; sourceTree = "<group>"; };
+		58F48B0B1E5AFDC00111F718 /* MacFirewallExtension-Local.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "MacFirewallExtension-Local.entitlements"; sourceTree = "<group>"; };
+		402517879312764E355658EA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A8302DD32220A6A648FFF11E /* NetworkExtension.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = NetworkExtension.framework; path = System/Library/Frameworks/NetworkExtension.framework; sourceTree = SDKROOT; };
+		ED496A83CDBEFFE9DF05F454 /* SystemExtensions.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SystemExtensions.framework; path = System/Library/Frameworks/SystemExtensions.framework; sourceTree = SDKROOT; };
+		F2A054C33F7D8AAB77697340 /* ServiceManagement.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ServiceManagement.framework; path = System/Library/Frameworks/ServiceManagement.framework; sourceTree = SDKROOT; };
+		3FAF22F0282EDC12166EDECC /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
+		C5B3FA8D426296421D147207 /* libsqlite3.tbd */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.text-based-dylib-definition; name = libsqlite3.tbd; path = usr/lib/libsqlite3.tbd; sourceTree = SDKROOT; };
+		9A7A32549D604D05DAA740BC /* MacFirewall.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MacFirewall.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C99272A893181F024CBC8E28 /* com.macfirewall.app.extension.systemextension */ = {isa = PBXFileReference; explicitFileType = "wrapper.system-extension"; includeInIndex = 0; path = com.macfirewall.app.extension.systemextension; sourceTree = BUILT_PRODUCTS_DIR; };
+		0B02FB22CA278406841E06EA /* MacFirewallTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MacFirewallTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		EC27B157BDF289DAB5CE401E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				09F497C0800A6002AA92C7DE,
+				2115C0FE1085EC0F86997E03,
+				097AEAD2A7A9039EF05EE85E,
+				4A69AEB64A55B7F47B28C6B1,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B72723265CE1C66BBD292A5C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1ABBE3943213E4247D25E3BC,
+				9421E63FB488D79D9074C50B,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4B6C9C0924F981F8DD0F70A6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		171D6C198AE40ED4A040BB61 = {
+			isa = PBXGroup;
+			children = (
+				F9CC34EB656D9CF1F01E41A9 /* Config */,
+				89600F1586D8B75E6BEC7B40 /* Shared */,
+				D0D2E5FA91DF38494C67CEBC /* MacFirewall */,
+				11BCCE248153AA22C1B16F2E /* MacFirewallExtension */,
+				667403A73BFD1B91BEBC693C /* MacFirewallTests */,
+				52308DF7C5083D9D6B58F8F4 /* Frameworks */,
+				27376E0C7D98A85EF39644D5 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		27376E0C7D98A85EF39644D5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9A7A32549D604D05DAA740BC /* MacFirewall.app */,
+				C99272A893181F024CBC8E28 /* MacFirewallExtension.systemextension */,
+				0B02FB22CA278406841E06EA /* MacFirewallTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		52308DF7C5083D9D6B58F8F4 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A8302DD32220A6A648FFF11E /* NetworkExtension.framework */,
+				ED496A83CDBEFFE9DF05F454 /* SystemExtensions.framework */,
+				F2A054C33F7D8AAB77697340 /* ServiceManagement.framework */,
+				3FAF22F0282EDC12166EDECC /* Security.framework */,
+				C5B3FA8D426296421D147207 /* libsqlite3.tbd */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		F9CC34EB656D9CF1F01E41A9 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				BE0E71168EB30B1D010B92ED /* LocalDev.xcconfig */,
+				BA115F7268F602E14DF6B505 /* Shared.xcconfig */,
+				7689A9BE1581C61DCBEAC4CA /* Signing.xcconfig */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		45401075431ABBF2DB9017C9 /* IPC */ = {
+			isa = PBXGroup;
+			children = (
+				35217D412F507083777854F7 /* FirewallXPCProtocol.swift */,
+			);
+			path = IPC;
+			sourceTree = "<group>";
+		};
+		278FF3E40B4A8E93919B68B1 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				6A0EB2B0823813CE9E25A97E /* AppNetworkModels.swift */,
+				D23F04BE77A696974737BA01 /* FirewallConfigurationPayload.swift */,
+				09648F758BAF43927E6147E2 /* FirewallRule.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		BFDE74ADD486070BE1815331 /* Rules */ = {
+			isa = PBXGroup;
+			children = (
+				6EE6D840991BA9BE5EF24E5B /* FirewallRuleEngine.swift */,
+			);
+			path = Rules;
+			sourceTree = "<group>";
+		};
+		FA8ACC6D1A285DB906678B66 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				81E3AC8267CFA4E1E3B0F64B /* ByteFormatter.swift */,
+				A5AF7A02AA0E870329778C2B /* NettopParser.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		89600F1586D8B75E6BEC7B40 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				45401075431ABBF2DB9017C9 /* IPC */,
+				278FF3E40B4A8E93919B68B1 /* Models */,
+				BFDE74ADD486070BE1815331 /* Rules */,
+				FA8ACC6D1A285DB906678B66 /* Utilities */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		5DF35CF49F42511C7C8E7D4F /* App */ = {
+			isa = PBXGroup;
+			children = (
+				7ADC18C8BF0F8FEE2DB93613 /* AppDelegate.swift */,
+				CF4421BF7A78DFEAF0A03F7B /* AppState.swift */,
+				70E2BA018271699E84BC7ECF /* MacFirewallApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		043BFCC8D17C163A93B8BA28 /* Entitlements */ = {
+			isa = PBXGroup;
+			children = (
+				028C51ECAA1B639CD8010552 /* MacFirewall-Local.entitlements */,
+				F32C469CE050BDACEC271ACE /* MacFirewall.entitlements */,
+			);
+			path = Entitlements;
+			sourceTree = "<group>";
+		};
+		A3425116BFDE8752F2F3FBE9 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				309816553DB6C2161FCC3E51 /* FirewallIPCClient.swift */,
+				C24759AD6378194222FC99F0 /* LaunchAtLoginManager.swift */,
+				06FCA2CC35AF9788DD629B28 /* NetworkMonitorService.swift */,
+				6E9E1E06EDE97C28175CC545 /* ProcessAppResolver.swift */,
+				6E9205E7C2E0D221B1673F34 /* SystemExtensionManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		8D17FD9655A2D8935E6E533A /* Storage */ = {
+			isa = PBXGroup;
+			children = (
+				46920BE0AB05F7D9A15A72D9 /* UsageDatabase.swift */,
+			);
+			path = Storage;
+			sourceTree = "<group>";
+		};
+		086D9D8DB985E67E01D5C061 /* Applications */ = {
+			isa = PBXGroup;
+			children = (
+				492A58A2F8A447AD90C50A8D /* AppDetailSheet.swift */,
+				33A8861B26D2858394DDB166 /* ApplicationsListView.swift */,
+			);
+			path = Applications;
+			sourceTree = "<group>";
+		};
+		3C70625285391C5DF6986092 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				B0D444A20EF727512B216311 /* AppIconView.swift */,
+				0242102A675B4AB3D650A1AC /* StatCardView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		6486096CC0D10793930627A3 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				DD37344F11F5F9A272CCBC33 /* DashboardView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		F4E863685F482BC3315EA911 /* Firewall */ = {
+			isa = PBXGroup;
+			children = (
+				6FF6927D0EF845D48493B939 /* ActivityLogView.swift */,
+				EE5087B37CE40004EA3F9B19 /* FirewallRulesView.swift */,
+			);
+			path = Firewall;
+			sourceTree = "<group>";
+		};
+		D4EFC50B1665AC731FAC52C1 /* History */ = {
+			isa = PBXGroup;
+			children = (
+				84E7646608DA89D59B64E556 /* UsageHistoryView.swift */,
+			);
+			path = History;
+			sourceTree = "<group>";
+		};
+		FCD2AFB43DBC6F99A1E6571F /* MenuBar */ = {
+			isa = PBXGroup;
+			children = (
+				C8425A891F03D7AE364C5A82 /* MenuBarPopoverView.swift */,
+			);
+			path = MenuBar;
+			sourceTree = "<group>";
+		};
+		82E5E5F22F42CDF864DB577B /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				7B940D8082F86628557A5A00 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		7AED858ED73121122C151A60 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				086D9D8DB985E67E01D5C061 /* Applications */,
+				3C70625285391C5DF6986092 /* Components */,
+				6486096CC0D10793930627A3 /* Dashboard */,
+				F4E863685F482BC3315EA911 /* Firewall */,
+				D4EFC50B1665AC731FAC52C1 /* History */,
+				FCD2AFB43DBC6F99A1E6571F /* MenuBar */,
+				82E5E5F22F42CDF864DB577B /* Settings */,
+				E90BD33C8546837BC4F4BBD6 /* MainWindowView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D0D2E5FA91DF38494C67CEBC /* MacFirewall */ = {
+			isa = PBXGroup;
+			children = (
+				5DF35CF49F42511C7C8E7D4F /* App */,
+				043BFCC8D17C163A93B8BA28 /* Entitlements */,
+				A3425116BFDE8752F2F3FBE9 /* Services */,
+				8D17FD9655A2D8935E6E533A /* Storage */,
+				7AED858ED73121122C151A60 /* Views */,
+				402517879312764E355658EA /* Assets.xcassets */,
+				FE9D1F526358A9E90F6FDF15 /* Info.plist */,
+			);
+			path = MacFirewall;
+			sourceTree = "<group>";
+		};
+		49236F7E4438921D8DE9758D /* Entitlements */ = {
+			isa = PBXGroup;
+			children = (
+				58F48B0B1E5AFDC00111F718 /* MacFirewallExtension-Local.entitlements */,
+				F4D30FA8A7B6E1B4FDD7BA24 /* MacFirewallExtension.entitlements */,
+			);
+			path = Entitlements;
+			sourceTree = "<group>";
+		};
+		11BCCE248153AA22C1B16F2E /* MacFirewallExtension */ = {
+			isa = PBXGroup;
+			children = (
+				49236F7E4438921D8DE9758D /* Entitlements */,
+				5EFD2E85F22A66D124779112 /* AuditTokenResolver.swift */,
+				03CB048460F9EF0E363EEC82 /* FilterDataProvider.swift */,
+				93F4CE89845FAA0E123B898A /* IPCServer.swift */,
+				DBC027DC3EDC7E0414E99AE5 /* Info.plist */,
+				B2923872BF449F8BAAE17DB8 /* main.swift */,
+			);
+			path = MacFirewallExtension;
+			sourceTree = "<group>";
+		};
+		667403A73BFD1B91BEBC693C /* MacFirewallTests */ = {
+			isa = PBXGroup;
+			children = (
+				FE47ED57289081402CAF3E06 /* ByteFormatterTests.swift */,
+				5919AFC5E0749CE91120360E /* FirewallRuleEngineTests.swift */,
+				1C0C25DAE8391B22443138EA /* NettopParserTests.swift */,
+				068A43611297506B5358A3A0 /* UsageDatabaseTests.swift */,
+			);
+			path = MacFirewallTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		44A89D09E2065D06728462FC /* MacFirewall */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FADD181A4448BBFBE51794B5 /* Build configuration list for PBXNativeTarget "MacFirewall" */;
+			buildPhases = (
+				67CECD4E850EF0251B6EAB73 /* Sources */,
+				EC27B157BDF289DAB5CE401E /* Frameworks */,
+				3AE8EBF781698099DA5A2B72 /* Resources */,
+				D00834EC74A8169194C87D54 /* Embed System Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				85F65E2F77A67340B9B0F53D /* PBXTargetDependency */,
+			);
+			name = MacFirewall;
+			productName = MacFirewall;
+			productReference = 9A7A32549D604D05DAA740BC /* MacFirewall.app */;
+			productType = "com.apple.product-type.application";
+		};
+		06F6E10C923F96800FD8EFF9 /* MacFirewallExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8637BD6208AE21C0A543E5E2 /* Build configuration list for PBXNativeTarget "MacFirewallExtension" */;
+			buildPhases = (
+				A7D66AF0F1F4ADEA0C57EA41 /* Sources */,
+				B72723265CE1C66BBD292A5C /* Frameworks */,
+				CBE870587B57A3A9EBC9CEA6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MacFirewallExtension;
+			productName = MacFirewallExtension;
+			productReference = C99272A893181F024CBC8E28 /* MacFirewallExtension.systemextension */;
+			productType = "com.apple.product-type.system-extension";
+		};
+		B29C22261C112B4C68F954B3 /* MacFirewallTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 88AD9C2F0AFE780F019F447D /* Build configuration list for PBXNativeTarget "MacFirewallTests" */;
+			buildPhases = (
+				EBD8F8C284F6389AD434B4B4 /* Sources */,
+				4B6C9C0924F981F8DD0F70A6 /* Frameworks */,
+				B9CE5DF1C937B03A6667C8D2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6DF5BEF3ACF6F2B5AB85C58B /* PBXTargetDependency */,
+			);
+			name = MacFirewallTests;
+			productName = MacFirewallTests;
+			productReference = 0B02FB22CA278406841E06EA /* MacFirewallTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		04DE65AF4E14DA9CDD159743 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					44A89D09E2065D06728462FC = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					06F6E10C923F96800FD8EFF9 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					B29C22261C112B4C68F954B3 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 44A89D09E2065D06728462FC;
+					};
+				};
+			};
+			buildConfigurationList = 9C6433B6687E1695F7201196 /* Build configuration list for PBXProject "MacFirewall" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 171D6C198AE40ED4A040BB61;
+			productRefGroup = 27376E0C7D98A85EF39644D5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				44A89D09E2065D06728462FC /* MacFirewall */,
+				06F6E10C923F96800FD8EFF9 /* MacFirewallExtension */,
+				B29C22261C112B4C68F954B3 /* MacFirewallTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3AE8EBF781698099DA5A2B72 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				50FDD998376F3BF03BDE34BB,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CBE870587B57A3A9EBC9CEA6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B9CE5DF1C937B03A6667C8D2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		67CECD4E850EF0251B6EAB73 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F9F0D435730F47E1BC098A02,
+				CA217C52C81FBC452FDB8592,
+				B09998E2B81237BB09685612,
+				AF14F941FC413667664C99D7,
+				7DF01BD71DC02D6197E9A04F,
+				9D81A63F1253335CD9EA59F8,
+				94667D4622C8E467C5511EAF,
+				0F15355D6976403A16C649D4,
+				A0D9D89C31A94CEC9BD50ED8,
+				F23E8A17F39D6A553AD50E59,
+				A86A71B0756904C64B86FC0F,
+				113297D2AEC737809DF29A8C,
+				A59236ECE333E73785F11B32,
+				F39B14D97865DD193F5B352C,
+				9ED84D5A25BA17DFC7821147,
+				741186CF17D65383620437B6,
+				1B6D439B1283186197CB9976,
+				C72B5A975C26AB4BAD9B2E32,
+				74E2E5397EB91E3C8DBEC51F,
+				E2AAA3E580F5646F440B5237,
+				7046E7B7871867134FE0C5F9,
+				B4F203506A274A739F32B234,
+				4A7CE4E2F5DEF7B2C00C8455,
+				EACFF8911211A6392089E4FF,
+				56CCDE7C475B8EA22E5F7B6F,
+				0BE75E62E2ACAF8F004F78D8,
+				87AF405C5C28E3B43F8AB9B0,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A7D66AF0F1F4ADEA0C57EA41 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B3314FD51ACDF01DD37A6572,
+				B1DE1A2627123183C39B3245,
+				688BD2A7179066BA7561671E,
+				8E16B4B96EC39393E4CBA6DD,
+				18F30437506F5C966FB55606,
+				F2E2D8F58EFA0A5FE8FECD46,
+				14643134CEE38F196B10DCB2,
+				5361992F99989500AA624DD6,
+				E498F22CCFC6C03CC0D5494B,
+				F7A00DD680054C4A35D81EB3,
+				332B946E056ADA572B617694,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EBD8F8C284F6389AD434B4B4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1EB0B0869509288C9526F5FE,
+				B9728B413FCD5718E2B13BEE,
+				F945719D09290124FB58B791,
+				EB125B2021061FD064E7D9D3,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		85F65E2F77A67340B9B0F53D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 06F6E10C923F96800FD8EFF9 /* MacFirewallExtension */;
+			targetProxy = 2EC93577570D49C64B5B787F /* PBXContainerItemProxy */;
+		};
+		6DF5BEF3ACF6F2B5AB85C58B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 44A89D09E2065D06728462FC /* MacFirewall */;
+			targetProxy = 564A55ABB46BFBC303D1931B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		52BA41CCA79E95FAFE0742F6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BA115F7268F602E14DF6B505;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		BD5E330EA653375B6BFCD2BE /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BA115F7268F602E14DF6B505;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		9E5F6A6DCAF342810E3618A4 /* LocalDev */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BE0E71168EB30B1D010B92ED;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG LOCAL_DEV";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = LocalDev;
+		};
+		8B7A5DA16D8A004B8D58B59A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MacFirewall/Entitlements/MacFirewall.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = MacFirewall/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				PRODUCT_NAME = MacFirewall;
+			};
+			name = Debug;
+		};
+		F47372403DF5CE18EEE3C468 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = MacFirewall/Entitlements/MacFirewall.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = MacFirewall/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				PRODUCT_NAME = MacFirewall;
+			};
+			name = Release;
+		};
+		360CFA2E230E1A7A6C771AE5 /* LocalDev */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "MacFirewall/Entitlements/MacFirewall-Local.entitlements";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_PREVIEWS = YES;
+				INFOPLIST_FILE = MacFirewall/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID)";
+				PRODUCT_NAME = MacFirewall;
+			};
+			name = LocalDev;
+		};
+		033CAC4E5552DA65A6451B0A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = MacFirewallExtension/Entitlements/MacFirewallExtension.entitlements;
+				INFOPLIST_FILE = MacFirewallExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(EXTENSION_BUNDLE_ID)";
+				PRODUCT_NAME = "$(EXTENSION_BUNDLE_ID)";
+				SKIP_INSTALL = YES;
+			};
+			name = Debug;
+		};
+		A03778A6EAF14FD4A5A336F8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = MacFirewallExtension/Entitlements/MacFirewallExtension.entitlements;
+				INFOPLIST_FILE = MacFirewallExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(EXTENSION_BUNDLE_ID)";
+				PRODUCT_NAME = "$(EXTENSION_BUNDLE_ID)";
+				SKIP_INSTALL = YES;
+			};
+			name = Release;
+		};
+		0B22FF4134BAFAB5AC118589 /* LocalDev */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "MacFirewallExtension/Entitlements/MacFirewallExtension-Local.entitlements";
+				INFOPLIST_FILE = MacFirewallExtension/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(EXTENSION_BUNDLE_ID)";
+				PRODUCT_NAME = "$(EXTENSION_BUNDLE_ID)";
+				SKIP_INSTALL = YES;
+			};
+			name = LocalDev;
+		};
+		670BD2FA71067C357220E50F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MacFirewall.app/Contents/MacOS/MacFirewall";
+			};
+			name = Debug;
+		};
+		4F83811D69AB082236FDFEB2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MacFirewall.app/Contents/MacOS/MacFirewall";
+			};
+			name = Release;
+		};
+		16A95F426A46A87256BA164D /* LocalDev */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_ID).tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MacFirewall.app/Contents/MacOS/MacFirewall";
+			};
+			name = LocalDev;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9C6433B6687E1695F7201196 /* Build configuration list for PBXProject "MacFirewall" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				52BA41CCA79E95FAFE0742F6 /* Debug */,
+				BD5E330EA653375B6BFCD2BE /* Release */,
+				9E5F6A6DCAF342810E3618A4 /* LocalDev */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FADD181A4448BBFBE51794B5 /* Build configuration list for PBXNativeTarget "MacFirewall" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8B7A5DA16D8A004B8D58B59A /* Debug */,
+				F47372403DF5CE18EEE3C468 /* Release */,
+				360CFA2E230E1A7A6C771AE5 /* LocalDev */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8637BD6208AE21C0A543E5E2 /* Build configuration list for PBXNativeTarget "MacFirewallExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				033CAC4E5552DA65A6451B0A /* Debug */,
+				A03778A6EAF14FD4A5A336F8 /* Release */,
+				0B22FF4134BAFAB5AC118589 /* LocalDev */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		88AD9C2F0AFE780F019F447D /* Build configuration list for PBXNativeTarget "MacFirewallTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				670BD2FA71067C357220E50F /* Debug */,
+				4F83811D69AB082236FDFEB2 /* Release */,
+				16A95F426A46A87256BA164D /* LocalDev */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 04DE65AF4E14DA9CDD159743 /* Project object */;
+}
