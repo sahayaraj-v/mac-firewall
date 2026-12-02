@@ -2,6 +2,9 @@
 
 A native macOS (SwiftUI + NetworkExtension) application that monitors live per-application network bandwidth, records historical usage in SQLite, blocks or allows apps at the kernel socket layer, and runs quietly in the background minimized to the macOS menu bar.
 
+> [!NOTE]
+> **Vibecoded Project Disclaimer:** This app was largely **vibecoded** (built with AI assistance). It is an experimental, hobbyist project provided **as-is** without warranty. Because it interacts with macOS networking and System Extensions, please review the source code before trusting it in security-critical or production environments. Bug reports, audits, and PRs are welcome!
+
 ---
 
 ## Features
